@@ -1,0 +1,12 @@
+{
+  "latest_version": "v4.15.0",
+  "released_at": "2026-12-25",
+  "download_url": "https://example.com/stockcast/StockCastAI_v4.15.0_Setup.exe",
+  "sha256": "SHA256SUMS.txt에 생성된 64자리 해시값을 여기에 붙여넣으세요",
+  "mandatory": false,
+  "notes": [
+    "PySide6(LGPL v3) 전환 및 오프라인 HWID 1PC 정품 라이선스 적용",
+    "달력 법정공휴일·KRX 휴장일 표시 및 검정 테마 가시성 개선",
+    "좌측 하단 KOSPI·KOSDAQ 시장 실시간 수급 바 및 18시 확정 자동 반영"
+  ]
+}
