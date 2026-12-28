@@ -1,1 +1,14 @@
-C:\stock\version_sample.json
+{
+  "latest_version": "v5.0",
+  "released_at": "2026-12-28",
+  "download_url": "https://github.com/oplus33-dragon/stockcast-updates/releases/latest",
+  "sha256": "49b76c12b65fb9c7f5489c76fede4ad9dd776107df84d0994121fd5fc72fb31a",
+  "notes": [
+    "StockCast AI Flagship v5.0 정식 출시",
+    "누구나 쉽게 사용: 설치 한 번 · 원클릭 통합 분석 · 50여 종 실시간 용어 툴팁 · 14일 무료 체험(대표 3종목)",
+    "인터랙티브 차트 편집·작도 자동 저장 및 일봉 차트분석 4단 요약 팝업",
+    "ATR 비중 계산기 & 3분할 매수 시뮬레이션 · 공통종목 교차 스캐너",
+    "전 종목 기술성장 스캐너(흑자 기술성장 · 저자본 딥테크 · 통합 TOP)",
+    "급등·바닥매집 5탭(쌍끌이 눌림 포함) · 테마주 11대 섹터 검색 · 고배당주 전용 탭 탑재"
+  ]
+}
